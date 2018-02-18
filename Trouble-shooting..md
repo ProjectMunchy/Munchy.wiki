@@ -1,1 +1,1 @@
-#Error codes and how to fix them.
+# 1. Errors and how to fix them
