@@ -3,5 +3,5 @@
 # Getting started
 Follow these steps to install the application and to learn how to use it.
 
-## Setting up your program.
+## 1. Setting up your program.
  Here are the first steps to get you started with the program.
