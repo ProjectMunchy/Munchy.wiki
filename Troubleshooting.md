@@ -7,3 +7,13 @@ Don't be frightened by the look of this, error codes in Munchy© are abbreviatio
 RFOSM = Recipe File On Start Missing. Armed with this knowledge you are now ready to face and fix any error!
 
 # Error List
+
+## ERR-IMGFM - Error - Image File Missing. The image folder that contains the recipe images seems to have been deleted.
+### Fix instructions: 
+1. Make sure the program is closed.
+2. Press WINDOWS KEY + R > Type %appdata% into the Text Box > Press ENTER.
+3. Locate the "Munchy" folder and open it. 
+4. From the ZIP file you downloaded when downloading the application locate the "Trouble Pack" folder.
+5. From the "Trouble Pack" folder find the "Images" folder and copy it.
+6. In the "Munchy" folder paste in the "Images" folder. 
+7. Close the folder and restart the program.
