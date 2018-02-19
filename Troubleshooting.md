@@ -17,3 +17,13 @@ RFOSM = Recipe File On Start Missing. Armed with this knowledge you are now read
 5. From the "Trouble Pack" folder find the "Images" folder and copy it.
 6. In the "Munchy" folder paste in the "Images" folder. 
 7. Close the folder and restart the program.
+
+## ERR-RFM - Error - Resource File Missing. A file necessary for the correct operation of the program is missing. Most likely either the Recipe file or FoodData file is missing.
+### Fix instructions
+1. Make sure the program is closed.
+2. Press WINDOWS KEY + R > Type %appdata% into the Text Box > Press ENTER.
+3. Locate the "Munchy" folder and open it. 
+4. From the ZIP file you downloaded when downloading the application locate the "Trouble Pack" folder.
+5. From the "Trouble Pack" folder find the "Recipes.json" and "FoodData.json" files and copy them.
+6. In the "Munchy" folder paste in the "Recipes.json" and "FoodData.json" files. 
+7. Close the folder and restart the program.
