@@ -29,7 +29,7 @@
 15. public List<float> SuggestedAmounts { get; set; } - A list that holds amounts that the user can fast add(holds maximum of 4 items)
 
 ## RecipeDef 
-
+== NOTE == Units, Amount, BGIngredients and USIngredients **_MUST HAVE_** the **_SAME_** number of elements.
 1. public string TypeOfFood { get; set; }
 2. public string USName { get; set; }
 3. public string BGName { get; set; }
@@ -38,10 +38,10 @@
 6. public string TimeToCook { get; set; }
 7. public List<string> USIngredients { get; set; }
 8. public List<string> BGIngredients { get; set; }
-9. public List<float> Amounts { get; set; }
-10. public List<string> TimeTags { get; set; }
-11. public List<string> UserTags { get; set; }
-12. public List <string> Units { get; set; }
-13. public string ImageFile { get; set; }
-14. public int RecipeIndex { get; set; }
-15. public int Calories { get; set; }         
+9. public List<float> Amounts { get; set; } - The ingredient amount for the recipe.
+10. public List<string> TimeTags { get; set; } - shows what time of day the recipe is suitable for. 
+11. public List<string> UserTags { get; set; } - the tags the show what users the recipe is suitable for.
+12. public List <string> Units { get; set; } - the units of measurement used in the recipe.
+13. public string ImageFile { get; set; } -  the name of the image ending in .jpg
+14. public int RecipeIndex { get; set; } - This is the number that is used for sorting recipes.
+15. public int Calories { get; set; }  - Total calories the recipe has.       
