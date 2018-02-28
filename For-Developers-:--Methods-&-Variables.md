@@ -1,6 +1,6 @@
 # Munchy API
 
-## Program Manager
+## Program Manager 
 1. (LINE 77) GetRecipeSaver() returns a RecipeSaver class that is deserialized from the .json save file. 
 
 2. (LINE 94) GetStatisticManager() returns a StatisticsManager class that is deserialized from the .json save file.
@@ -46,3 +46,23 @@
 13. public string ImageFile { get; set; } -  the name of the image ending in .jpg
 14. public int RecipeIndex { get; set; } - This is the number that is used for sorting recipes.
 15. public int Calories { get; set; }  - Total calories the recipe has.       
+
+## FoodManager 
+1. (LINE 31) GetFoodDefinitions() - Deserializes the FoodData dictionary from .json file.
+
+## FridgeTemplates
+1. (LINE 34) RefreshBGList() - updates the list of the Bulgarian names of foods that are present in the fridge.
+
+2. (LINE 47) AddToFridge(FoodDef ItemToAdd) - Adds the food item that is passed into the fridge.
+
+3. (LINE 58) RemoveFromFridge(string ItemToRemove) - Removes an item from the fridge dictionary based on the key of the element (the key is the USName of the FoodDef being removed)
+
+4. (LINE 71) FridgeConatains(string[] foods, float[] amounts) - A boolean that checks if the fridge contains a set array of strings and their corresponding amounts)
+
+5. (LINE 101) ModifyFoodItemAmount(List<string> FoodItemsToChange, List<float> AmountsToChange, List<string>Units, FoodManager foodManager) - A function that modifies the amounts of food items in the fridge based on corresponding units and amounts.
+
+6. (LINE 132) UsersFridge() - Deserializes the users fridge.
+
+7. (LINE 152) SaveFridge() - Handles saving the user fridge via serialization.
+
+8. (LINE 164) ClearFridge() - Removes all the items from the fridge at once.
